@@ -1,0 +1,10 @@
+name = "triage-pma-misericordia"
+compatibility_date = "2024-09-01"
+pages_build_output_dir = "dist"
+
+# Dopo aver creato il Namespace KV (vedi README, Passo 3),
+# incolla qui l'id restituito da:
+#   npx wrangler kv namespace create TRIAGE_KV
+[[kv_namespaces]]
+binding = "TRIAGE_KV"
+id = "INCOLLA_QUI_ID_NAMESPACE_KV"
