@@ -7,4 +7,4 @@ pages_build_output_dir = "dist"
 #   npx wrangler kv namespace create TRIAGE_KV
 [[kv_namespaces]]
 binding = "TRIAGE_KV"
-id = "INCOLLA_QUI_ID_NAMESPACE_KV"
+id = "5aa72ab3db9e401fabf03b7e582c0aa1"
